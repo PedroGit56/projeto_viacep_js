@@ -1,0 +1,78 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(248, 248, 81);
+    margin: 0;
+    gap: 15px;
+    
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    width: 400px;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 16px;
+    padding: 12px;
+    border: 1px solid rgb(146, 146, 146);
+    padding: 30px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+
+
+
+
+}
+
+input {
+    outline: none;
+    border: none;
+    background-color: rgb(232, 232, 232);
+    padding: 15px;
+    border-radius: 16px;
+}
+
+button {
+    border: none;
+    background-color:rgb(81, 138, 251); 
+    padding: 14px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    
+}
+
+.cabecalho {
+    width: 100%;
+    background-color: rgb(59, 121, 246);
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+#limpar {
+    background-color: red;
+    color: white;
+}
